@@ -1,0 +1,42 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+
+# SSH private keys
+id_rsa
+id_ed25519
+rhcsa_ed25519
+ssh_host_*_key
+*.pem
+*.key
+*.ppk
+
+# Sensitive Linux files
+shadow
+gshadow
+authorized_keys
+known_hosts
+
+# Red Hat subscription credentials
+entitlement/
+consumer/
+
+# Backups and virtual disks
+*.qcow2
+*.vmdk
+*.iso
+*.bak
+backups/
+
+# Logs
+*.log
+
+# IDE and operating system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
